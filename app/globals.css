@@ -1,8 +1,58 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'HK Grotesk Wide';
+  src: url('/fonts/HKGroteskWide-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk Wide';
+  src: url('/fonts/HKGroteskWide-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk Wide';
+  src: url('/fonts/HKGroteskWide-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk Wide';
+  src: url('/fonts/HKGroteskWide-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk Wide';
+  src: url('/fonts/HKGroteskWide-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk Wide';
+  src: url('/fonts/HKGroteskWide-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #050505;
+  --foreground: #EAEAEA;
+  --accent: #CCFF00;
+  --font-hk-grotesk-wide: 'HK Grotesk Wide', sans-serif;
 }
 
 @theme inline {
@@ -23,4 +73,154 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom styles for portfolio */
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(128, 128, 128, 0.3);
+  color: transparent;
+}
+
+.text-stroke-white {
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 1);
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.pixel-text {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  text-rendering: optimizeSpeed;
+  font-smooth: never;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+}
+
+/* Swiss International Style Typography */
+.swiss-hero {
+  font-size: clamp(6rem, 15vw, 12rem);
+  line-height: 0.85;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  font-family: var(--font-hk-grotesk-wide);
+}
+
+.swiss-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  font-family: var(--font-hk-grotesk-wide);
+}
+
+.swiss-subtitle {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-family: var(--font-hk-grotesk-wide);
+}
+
+.tracking-tight-swiss {
+  letter-spacing: -0.05em;
+}
+
+.tracking-tighter-swiss {
+  letter-spacing: -0.08em;
+}
+
+/* Brutalist Styles */
+.brutal-border {
+  border: 3px solid #EAEAEA;
+  border-radius: 0;
+}
+
+.brutal-border-thick {
+  border: 4px solid #EAEAEA;
+  border-radius: 0;
+}
+
+.brutal-border-accent {
+  border: 3px solid #CCFF00;
+  border-radius: 0;
+}
+
+.brutal-shadow {
+  box-shadow: 8px 8px 0px #CCFF00;
+}
+
+.brutal-shadow-black {
+  box-shadow: 6px 6px 0px #EAEAEA;
+}
+
+.brutal-border-b {
+  border-bottom: 3px solid #EAEAEA;
+}
+
+.brutal-border-t {
+  border-top: 3px solid #EAEAEA;
+}
+
+.text-expressive {
+  font-family: var(--font-hk-grotesk-wide), var(--font-geist-mono), sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.text-mono-brutal {
+  font-family: var(--font-geist-mono), 'Courier New', monospace;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.overlap-element {
+  position: relative;
+  z-index: 10;
+}
+
+.overlap-element-behind {
+  position: relative;
+  z-index: 5;
+}
+
+/* Animations pour formes géométriques style GSAP */
+@keyframes geometric-float {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(30px, -20px) rotate(5deg);
+  }
+  66% {
+    transform: translate(-20px, 30px) rotate(-5deg);
+  }
+}
+
+@keyframes geometric-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes geometric-pulse {
+  0%, 100% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@media (min-width: 768px) {
+  body {
+    cursor: none;
+  }
 }

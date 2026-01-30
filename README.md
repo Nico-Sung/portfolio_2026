@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio 2026
 
-## Getting Started
+Portfolio créatif moderne construit avec Next.js, TypeScript, Tailwind CSS et Framer Motion.
 
-First, run the development server:
+## 🚀 Technologies
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js 16** - Framework React avec App Router
+- **TypeScript** - Typage statique
+- **Tailwind CSS** - Framework CSS utilitaire
+- **Framer Motion** - Bibliothèque d'animations
+- **Lucide React** - Icônes
+
+## 📁 Structure du projet
+
+```
+portfolio_2026/
+├── app/                    # App Router Next.js
+│   ├── layout.tsx         # Layout principal
+│   ├── page.tsx           # Page d'accueil
+│   └── globals.css        # Styles globaux
+├── components/
+│   ├── ui/                # Composants UI réutilisables
+│   │   ├── CustomCursor.tsx
+│   │   ├── Marquee.tsx
+│   │   └── ProjectPreview.tsx
+│   └── sections/          # Sections de la page
+│       ├── Navigation.tsx
+│       ├── Hero.tsx
+│       ├── About.tsx
+│       ├── Projects.tsx
+│       ├── Experience.tsx
+│       ├── Skills.tsx
+│       └── Footer.tsx
+├── data/                  # Données statiques
+│   ├── projects.ts
+│   ├── experiences.ts
+│   └── skills.ts
+├── hooks/                 # Hooks personnalisés
+│   ├── useTheme.ts
+│   └── useCursor.ts
+├── lib/                   # Utilitaires
+│   └── theme.ts
+└── types/                 # Types TypeScript
+    └── index.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Fonctionnalités
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- ✨ Animations fluides avec Framer Motion
+- 🌓 Mode sombre/clair avec persistance
+- 🖱️ Curseur personnalisé
+- 📱 Design responsive
+- 🎯 Prévisualisation des projets au survol
+- ⚡ Performance optimisée avec Next.js
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Installation
 
-## Learn More
+```bash
+# Installer les dépendances
+pnpm install
 
-To learn more about Next.js, take a look at the following resources:
+# Lancer le serveur de développement
+pnpm dev
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Build de production
+pnpm build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Démarrer le serveur de production
+pnpm start
+```
 
-## Deploy on Vercel
+## 📝 Notes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Le projet utilise `pnpm` comme gestionnaire de paquets
+- Les animations sont optimisées pour les performances
+- Le thème est persistant via localStorage
+- Le curseur personnalisé est désactivé sur mobile
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔧 Configuration
+
+Les thèmes (couleurs) sont configurables dans `lib/theme.ts`. Les données (projets, expériences, compétences) sont modifiables dans le dossier `data/`.
